@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  
+  </head>
+  <body>
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+  
+    
+
+
+<div class="container row mx-auto mt-5 ">
+
+ <form class="row g-3" method="post" enctype="multipart/form-data" action="/player">
+
+  <div class=" col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+
+  <div class="col-md-4">
+  <button type="submit" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#signup">Get Data</button>
+  </div>
+
+    <div class="col-md-5">
+    <label for="inputCity" class="form-label">Upload Front of Adaar Card</label>
+    <input type="file" class="form-control" id="inputpic" name="txtrcf" id="txtrcf">
+    
+   
+                    <br>
+                    <img src="pics/pngtree-no-image-vector-illustration-isolated-png-image_1694547.jpg" id="prev"
+                        height="150" width="150" alt="">
+  </div>
+
+    <div class="col-md-5">
+    <label for="inputCity" class="form-label">Profile Pic</label>
+
+    <input type="file" class="form-control" name="regPic" id="regPic" onchange="showPrev(regPic,prev)">
+                    <br>
+                    <img src="pics/pngtree-no-image-vector-illustration-isolated-png-image_1694547.jpg" id="prev"
+                        height="150" width="150" alt="">
+  </div>
+
+    <div class="col-md-5">
+    <label for="inputCity" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputpic" name="txtrcf" id="txtrcf">
+  </div>
+
+      <div class="col-md-5">
+    <label for="inputCity" class="form-label">Contact Number</label>
+    <input type="text" class="form-control" id="inputpic" name="txtrcf" id="txtrcf">
+  </div>
+
+      <div class="col-md-5">
+    <label for="inputCity" class="form-label">Games u Play</label>
+    <input type="text" class="form-control" id="inputpic" name="txtrcf" id="txtrcf">
+  </div>
+
+  
+<div class="mb-6">
+  <label for="exampleFormControlTextarea1" class="form-label">Other Information</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+
+</div>
+
+</body>
+</html>
